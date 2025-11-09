@@ -1,9 +1,13 @@
-venv/
+# Python
 __pycache__/
 *.pyc
-*.pyo
-.env
-data/*.csv  # Ignore large dataset CSVs if needed
-models/*.pkl  # If models are large/sensitive
-uploads/
+venv/
+env/
+
+# Data
+data/
+*.csv
+*.zip
+
+# Logs
 *.log
